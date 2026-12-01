@@ -2,7 +2,7 @@
 # Adaptive CUDA Histogram for Skewed Data
 
 - **Google Colab:** https://colab.research.google.com/drive/12aOsb-JMhCQ2kyEnV60-Jn_YYzwSKD0u?usp=sharing
-- **Demo video:** _(add link)_
+- **Demo video:** https://drive.google.com/file/d/1Wr0vcbnqcfOm_tVs0Y_jfEWbWR6pbq6D/view?usp=sharing
 
 ## Group Members
 
